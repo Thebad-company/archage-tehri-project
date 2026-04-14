@@ -3,7 +3,7 @@ import { Button } from "@/components/ui/button"
 import { Input } from "@/components/ui/input"
 import { Label } from "@/components/ui/label"
 import { Spinner } from "@/components/ui/spinner"
-import { CircleCheck as CheckCircle, Phone, Mail } from "lucide-react"
+import { CircleCheck as CheckCircle, Phone } from "lucide-react"
 
 export function FinalCTASection() {
   const [name, setName] = useState("")
